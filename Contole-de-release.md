@@ -12,4 +12,7 @@ Manter o controle da release tendo a visão do que está contida nela, se está 
 7. Adicione um icone de  :heavy_check_mark: para aprovado e :heavy_multiplication_x: para reprovado nos testes
 ![imagem2](https://github.com/devmateuss/BillingCicle/assets/38542504/ac6c5ab5-f43d-4119-93a3-4db490132fff)
 
+## Resultado
+![Screenshot from 2023-05-18 23-15-30](https://github.com/devmateuss/BillingCicle/assets/38542504/b3f2efba-b997-4413-b8b0-37bb7aa7eeca)
+
 
